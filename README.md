@@ -1,72 +1,44 @@
-<div align="center">
+<a href="https://mjunaid.me"><img src="assets/header.png" width="100%" alt="M Junaid. I build lightweight software that you can host and own: server tooling, Android and desktop apps, bots and automation."></a>
 
-# Hi, I'm M Junaid 👋
+<p align="center">
+  <a href="https://mjunaid.me"><b>mjunaid.me</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://x.com/realmjunaid"><b>X / Twitter</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="mailto:junaid@mjcreate.net"><b>junaid@mjcreate.net</b></a>
+</p>
 
-**AI hunter · Tech geek · Business-minded builder**
+I'm a developer based in Dhaka, Bangladesh. I make tools that stay small, keep your data with you, and are open for anyone to read. Alongside that, I track new AI models and releases, and automate the reporting so nobody has to check by hand.
 
-I build open-source tools that track the AI world, automate communities, and make everyday software calmer, more private, and local-first.
+## Featured work
 
-[![Website](https://img.shields.io/badge/Website-mjunaid.me-0A66C2?style=flat-square&logo=googlechrome&logoColor=white)](https://mjunaid.me)
-[![X](https://img.shields.io/badge/X-@realmjunaid-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/realmjunaid)
-[![GitHub](https://img.shields.io/badge/GitHub-realmjunaid-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/realmjunaid)
-[![Email](https://img.shields.io/badge/Email-junaid%40mjcreate.net-EA4335?style=flat-square&logo=minutemailer&logoColor=white)](mailto:junaid@mjcreate.net)
+<a href="https://github.com/realmjunaid/NanoPanel"><img src="assets/nanopanel.png" width="100%" alt="NanoPanel: host sites, apps and containers on your own VPS. Written in Rust as one binary, under 50 MB RAM when idle, and the web panel never runs as root."></a>
 
-</div>
+**[NanoPanel](https://github.com/realmjunaid/NanoPanel)** is an open-source hosting panel for one admin on one Ubuntu server. It runs WordPress, Laravel, Node.js, Python, static sites, Docker Compose apps and AI agents from a single dashboard. Each project gets its own Linux user with memory and CPU limits, so your server's resources go to your sites rather than to the panel.
 
----
+[Source](https://github.com/realmjunaid/NanoPanel) &nbsp;&nbsp; [Install guide](https://github.com/realmjunaid/NanoPanel#-quick-start-in-5-steps) &nbsp;&nbsp; [Releases](https://github.com/realmjunaid/NanoPanel/releases) &nbsp;&nbsp; [Security](https://github.com/realmjunaid/NanoPanel/blob/main/docs/SECURITY.md)
 
-## 🧭 About Me
+<br>
 
-- 🏹 **AI hunter**: I track free AI models and new releases across providers and X, and build bots that report them automatically.
-- 🛠️ **Tech geek**: I build desktop apps, Android apps, browser extensions, and self-hosted bots.
-- 💼 **Business-minded**: I focus on tools people actually use: free, open source, and privacy-respecting.
+<a href="https://github.com/realmjunaid/VGallery"><img src="assets/vgallery.png" width="100%" alt="VGallery: your photos and videos, scrolled like Reels, fully on your own device. For Android and Windows, offline first, with no account, ads or analytics."></a>
 
-## 🧰 Skills & Tools
+**[VGallery](https://github.com/realmjunaid/VGallery)** is a free photo and video gallery that turns your own library into a continuous vertical feed. It organises media by folder, zooms the whole feed at once, and keeps deleted files recoverable for 30 days.
 
-**Languages**
+[Source](https://github.com/realmjunaid/VGallery) &nbsp;&nbsp; [Download](https://github.com/realmjunaid/VGallery/releases)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+## More projects
 
-**Frameworks & Platforms**
+| Project | What it does | Built with |
+|:--|:--|:--|
+| [**AgentHQ**](https://github.com/realmjunaid/agenthq) | One local window for the AI coding agents on your PC: sessions, resource use, MCP servers, skills and models. | Rust, Tauri, React |
+| [**Ai Hunter**](https://github.com/realmjunaid/ai-hunter-bot) | Discord bot that reports free AI model announcements and catalogue changes. Also available as a [serverless version](https://github.com/realmjunaid/ai-hunter-cloudflare-bot). | Python, Cloudflare Workers |
+| [**Telegram Downloader**](https://github.com/realmjunaid/telegram-downloader-bot) | Self-hosted bot that turns links into original-quality files, up to 2 GB. | Python, Docker |
+| [**Multi Bot Launcher**](https://github.com/realmjunaid/Multi-Bot-Launcher) | Supervises several Discord bots on one server and restarts only the one that fails. | Python |
+| [**FB Bulk Image Downloader**](https://github.com/realmjunaid/fb-downloader) | Chrome extension that saves Facebook post and album images in original quality. | JavaScript |
+| [**Sansa Bot**](https://github.com/realmjunaid/sansa-bot) | Discord bot for anime, manga and quizzes, powered by MyAnimeList. | Python |
 
-![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
-![discord.py](https://img.shields.io/badge/discord.py-5865F2?style=flat-square&logo=discord&logoColor=white)
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Chrome Extensions](https://img.shields.io/badge/Chrome_Extension_(MV3)-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
+## Toolbox
 
-**Focus areas:** AI model tracking · Discord & Telegram bots · Desktop & Android apps · Self-hosting · Privacy-first software
-
-## 🚀 Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [**AgentHQ**](https://github.com/realmjunaid/agenthq) | One local, private window for every AI coding agent on your PC (Claude Code, OpenCode, Codex CLI, Grok CLI): sessions, projects, CPU/RAM, MCP, skills, and models. | Rust · Tauri · React |
-| [**VGallery**](https://github.com/realmjunaid/vgallery) | Free, offline-first photo and video gallery for Android and Windows that lets you scroll your own media vertically like Reels. No accounts, no tracking. | Kotlin · Jetpack Compose |
-| [**Ai Hunter**](https://github.com/realmjunaid/ai-hunter-bot) | Open-source Discord bot that tracks free-AI-model announcements on X and free-model changes on OpenRouter, OpenCode Zen, Infron, and TokenHarbor. | Python · discord.py |
-| [**Ai Hunter (Cloudflare)**](https://github.com/realmjunaid/ai-hunter-cloudflare-bot) | Serverless take on Ai Hunter. It runs on Cloudflare's free plan (Workers, Cron Triggers, KV) and posts free-model alerts to Discord. | JavaScript · Cloudflare Workers |
-| [**DBot: Telegram Downloader**](https://github.com/realmjunaid/telegram-downloader-bot) | Self-hosted Telegram bot that turns links (Mega, Terabox, Facebook, Instagram, YouTube, TikTok) into original-quality files, with up to 2 GB supported. | Python · Docker |
-| [**Multi Bot Launcher**](https://github.com/realmjunaid/multi-bot-launcher) | Runs and supervises multiple independent Python Discord bots from one server, restarting only the bot that fails. | Python |
-| [**Sansa Bot**](https://github.com/realmjunaid/sansa-bot) | Discord bot for anime, manga, memes, and quizzes, powered by MyAnimeList. | Python · discord.py |
-| [**FB Bulk Image Downloader**](https://github.com/realmjunaid/fb-downloader) | Chrome extension (Manifest V3) that downloads Facebook post and album images in original quality with one click. | JavaScript |
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-stats-extended.vercel.app/api?username=realmjunaid&show_icons=true&theme=tokyonight&hide_border=true&hide=stars" alt="M Junaid's GitHub stats" />
-<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=realmjunaid&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-</div>
-
-## 🔗 Connect
-
-- 🌐 Website / blog: [mjunaid.me](https://mjunaid.me)
-- 🐦 X: [@realmjunaid](https://x.com/realmjunaid)
-
-<div align="center"><sub>⭐ If you find one of my projects useful, a star is always appreciated!</sub></div>
+| | |
+|:--|:--|
+| **Languages** | Rust, Kotlin, Python, JavaScript |
+| **Apps** | Tauri, React, Jetpack Compose, Chrome extensions |
+| **Infrastructure** | Linux, Nginx, Podman, Docker, Cloudflare Workers |
